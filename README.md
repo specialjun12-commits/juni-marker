@@ -3,7 +3,7 @@
 화면을 캡처하고 번호·도형·화살표·형광펜·글자를 넣어 바로 복사하거나 저장하는 Windows 프로그램입니다.
 
 - 다운로드 페이지: https://specialjun12-commits.github.io/juni-marker/
-- 설치 파일: [JuniMarker_v1.15_Setup.zip](https://github.com/specialjun12-commits/juni-marker/releases/download/v1.15/JuniMarker_v1.15_Setup.zip) (버전 1.15, Windows 10/11 64비트, 파이썬·인터넷 필요 없음)
+- 설치 파일: [JuniMarker_v1.16_Setup.zip](https://github.com/specialjun12-commits/juni-marker/releases/download/v1.16/JuniMarker_v1.16_Setup.zip) (버전 1.16, Windows 10/11 64비트, 파이썬·인터넷 필요 없음)
 
 ## 설치
 1. zip 파일 우클릭 → 모두 압축 풀기
@@ -13,10 +13,10 @@
 지울 때는 같은 폴더의 `uninstall.bat`을 실행하세요.
 
 ## 파일 확인
-`certutil -hashfile JuniMarker_v1.15_Setup.zip SHA256` 결과가 아래 값과 같아야 합니다.
+`certutil -hashfile JuniMarker_v1.16_Setup.zip SHA256` 결과가 아래 값과 같아야 합니다.
 
 ```
-4d2dbeec162e5b926cb42417b24bf51759664459b635ad08c7f37081d39bbe00
+6f3d720ceca6b25b743c48af4034f2fd45949cb737316b93234c27c77863a59e
 ```
 
 이 저장소에는 다운로드 페이지만 있고, 프로그램은 릴리스 파일로 배포합니다.
